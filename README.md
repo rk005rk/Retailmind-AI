@@ -1,5 +1,5 @@
 
-# RetailMind AI – Intelligent Inventory & Sales Prediction System
+# RetailMind AI – Intelligent Inventory and Sales Prediction System
 
 **An intelligent retail management platform for inventory, sales insights, and demand prediction.**
 
